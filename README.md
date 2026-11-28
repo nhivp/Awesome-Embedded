@@ -50,7 +50,7 @@ Table of content
 
 ## Embedded Software Skill
 
-* [16 Essential Skills for Embedded Engineer](https://swedishembedded.com/insights-build-embedded-systems/)
+* [16 Essential Skills for Embedded Engineer](https://swedishembedded.com/product/skills)
 * [How to be low-level programmer](https://github.com/gurugio/lowlevelprogramming-university)
 * [Programmer Competency Matrix](https://www.sijinjoseph.com/programmer-competency-matrix/)
 
