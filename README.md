@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [NeuroTerm](https://neuroterm.dev) - Serial, SSH, WSL and TCP/RTT terminal for Windows and Linux. Its MCP server lets Claude Code and Codex read the serial console in a tab, and typing, resets and flashing wait for your Allow in that tab. Free for individuals.
 
 ## Tips & tricks
 
