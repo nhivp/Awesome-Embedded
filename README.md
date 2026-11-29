@@ -408,6 +408,7 @@ Table of content
 * [edge-agents (ForestHub)](https://github.com/ForestHubAI/edge-agents) - Open-source (AGPL-3.0) 30 MB AI agent runtime for edge devices. Offline by default; GPIO/UART/MQTT as first-class nodes; local SLMs alongside cloud LLMs. Runs on Raspberry Pi 5, Jetson Orin Nano, STM32MP25, ctrlX CORE.
 * [TiGrIS](https://tigris-ml.dev) - Ahead-of-time compiler that tiles ONNX models to fit microcontrollers with fixed RAM and flash budgets, executed by a dependency-free C runtime.
 * [voicute](https://github.com/voicute/onnx-wakeword) - Lightweight keyword spotting and wake word detection engine for ESP32 with INT8 quantization (~74KB per keyword), multi-language support including Chinese, and cross-platform ONNX Runtime inference.
+* [SEFR](https://github.com/hamidkm9/SEFR-Arduino) - Classifier that trains on the microcontroller itself in one pass, with no iterations and no dynamic memory, small enough for an Arduino Uno. An optional second pass fits LDA on the class scores for better multiclass accuracy. Available for Arduino, PlatformIO and ESP-IDF, and also merged into Arm's [CMSIS-DSP](https://github.com/ARM-software/CMSIS-DSP).
 
 ## Utilities
 
