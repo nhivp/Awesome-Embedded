@@ -392,6 +392,7 @@ Table of content
 ## Embedded GUI Development
 * [Embedded Wizard](https://www.embedded-wizard.de/) - Sophisticated GUI for Your Embedded Platform
 * [lvgl](https://lvgl.io/) - Graphics library to create an embedded GUI with easy-to-use graphical elements, beautiful visual effects and low memory footprint. It offers anti-aliasing, opacity, and animations using only one frame buffer.
+* [lvgl-rust](https://github.com/AlixANNERAUD/lvgl_rust) - Safe, `no_std` Rust bindings for LVGL 9, generated from your `lv_conf.h`, with no required heap allocation. Runs on ESP32, STM32, RP2040, nRF, RISC-V, WebAssembly and desktop.
 
 ## Machine Learning & AI on MCU
 * [nnom](https://github.com/majianjia/nnom) - A higher-level Neural Network library for microcontrollers.
