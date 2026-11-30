@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [Orcraft](https://orcraft.app) - The platform for test development and orchestration that lets you and your AI agents run the entire testing operation. Tests are plain Python; each step runs on the lab machine you choose, across Windows, Linux and macOS, with reboots inside a test.
 
 ## Tips & tricks
 
