@@ -246,6 +246,7 @@ Table of content
 * [c-periphery](https://github.com/vsergeev/c-periphery) - A C library for peripheral I/O (GPIO, SPI, I2C, MMIO, Serial) in Linux.
 * [OpenEmbedded](http://www.openembedded.org/wiki/Main_Page),
 * [Linux driver practices ](https://github.com/starnight/DriverPractice)
+* [linux-edu-pci-dev](https://github.com/oguzhankynk/linux-edu-pci-dev) - A Linux PCI driver for QEMU's EDU device (MMIO, interrupts, DMA, a character device) to practice PCI driver development without hardware.
 * [Linux Kernel Exploitation](https://github.com/xairy/linux-kernel-exploitation) - A bunch of links related to Linux kernel exploitation
 * [Linux Kernel Module Cheat](https://github.com/cirosantilli/linux-kernel-module-cheat)
 * [Start linux kernel module development!](https://rayanfam.com/topics/start-linux-kernel-module-development/)
