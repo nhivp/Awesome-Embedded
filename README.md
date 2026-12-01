@@ -323,6 +323,7 @@ Table of content
 * [7 Steps to Writing a Simple Cooperative Scheduler](https://www.edn.com/7-steps-to-writing-a-simple-cooperative-scheduler/)
 * [A simple OS kernel for research, teaching, and fun](https://github.com/dthain/basekernel)
 * [Operating Systems C Term 2018](https://github.com/Mcdonoughd/CS3013)
+* [atlOS](https://github.com/oguzhankynk/atlOS) - An experimental x86_64 OS in C++17 for learning: GRUB2 boot, paging with physical and virtual memory managers, a kernel heap, a cooperative scheduler, ring 3 user programs, a kernel shell and FAT16.
 
 ## WindowCE
 
