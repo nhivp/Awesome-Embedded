@@ -246,6 +246,7 @@ Table of content
 * [c-periphery](https://github.com/vsergeev/c-periphery) - A C library for peripheral I/O (GPIO, SPI, I2C, MMIO, Serial) in Linux.
 * [OpenEmbedded](http://www.openembedded.org/wiki/Main_Page),
 * [Linux driver practices ](https://github.com/starnight/DriverPractice)
+* [qemu-ntb](https://github.com/oguzhankynk/qemu-ntb) - A virtual PCIe Non-Transparent Bridge (NTB) for QEMU: two VMs run the unmodified Linux NTB stack (ntb_transport, ntb_netdev, ntb_perf), so NTB drivers can be developed and tested without NTB hardware.
 * [Linux Kernel Exploitation](https://github.com/xairy/linux-kernel-exploitation) - A bunch of links related to Linux kernel exploitation
 * [Linux Kernel Module Cheat](https://github.com/cirosantilli/linux-kernel-module-cheat)
 * [Start linux kernel module development!](https://rayanfam.com/topics/start-linux-kernel-module-development/)
