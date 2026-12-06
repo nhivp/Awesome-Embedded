@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [tibbo-ai-skills](https://github.com/SCANCODE-IOT/tibbo-ai-skills) - Agent Skills that teach AI coding agents (Claude Code, Codex, Gemini CLI) Tibbo BASIC for Tibbo controllers: TiOS API reference, a linter, a checker for Tibbit module layout and the 5 V power budget, 23 example programs, and builds with Tibbo's own compiler.
 
 ## Tips & tricks
 
