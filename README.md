@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [guma-unitree-devkit](https://github.com/guma-robots/guma-unitree-devkit) - Zero-dependency pip-installable Python CLI (`guma`) with 9 offline subcommands for ISO 11898-1 CAN-FD frame decoding, CycloneDDS/RTPS XML preflight checks, quadruped inspection mission validation, and CI robotics diagnostics.
 
 ## Tips & tricks
 
