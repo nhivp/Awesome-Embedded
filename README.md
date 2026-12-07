@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [hil-attest](https://github.com/jay28panchal/hil-attest) - Vendor-neutral in-toto attestations for hardware-in-the-loop tests: binds JUnit results, DUT metadata and UART logs to the SHA-256 of the exact firmware tested, with offline verification and release gates. Python, with a pytest plugin.
 
 ## Tips & tricks
 
