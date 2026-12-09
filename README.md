@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [rtu2mqtt](https://github.com/tethrio/rtu2mqtt) - Portable C reference design for a Modbus RTU to MQTT gateway: CRC-checked RTU framing, a NOR-flash store-and-forward queue tested with simulated power cuts, and a minimal MQTT QoS 1 client.
 
 ## Tips & tricks
 
