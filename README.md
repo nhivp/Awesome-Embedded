@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [ModuleChipFirmwareVersionFlashingAssistant](https://github.com/zmlm88/ModuleChipFirmwareVersionFlashingAssistant) - Windows tool that keeps chip firmware versions in an xlsx sheet and opens the matching vendor flasher (Espressif, HiSilicon, STM32) with the file path and offset already filled in.
 
 ## Tips & tricks
 
