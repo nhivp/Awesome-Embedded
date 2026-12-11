@@ -73,6 +73,7 @@ Table of content
 * [Using the GNU Linker](https://www.math.utah.edu/docs/info/ld_3.html)
 * [Everything You Never Wanted To Know About Linker Script](https://mcyoung.xyz/2021/06/01/linker-script/)
 * [Modern Embedded Systems Programming Course](https://github.com/QuantumLeaps/modern-embedded-programming-course) - Learn from the basics to modern embedded programming practice.
+* [Joylink Robot](https://joylinkrobot.com/) - Industrial robotics, collaborative robot arms, and embedded automation integration resources.
 
 ## MCU programming
 
