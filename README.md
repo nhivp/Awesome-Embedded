@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [SerialTT](https://github.com/train7-chw/SerialTT) - Portable Windows serial port terminal and hardware debugging suite (freeware) with 24-bit ANSI rendering, 24 macros with auto-CRC, Modbus RTU, automation scripts, record/replay, 4-channel live plotting, CRC analyzer, and 4-port logic/timing analyzer.
 
 ## Tips & tricks
 
