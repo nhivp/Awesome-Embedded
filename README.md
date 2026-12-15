@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [Floating ECU](https://floatingecu.com/tools/debug) - In-browser embedded tools: flash STM32/RP2040/ESP32 over SWD, DFU or serial, decode Cortex-M HardFaults, live variables from an ELF, SVD register viewer, serial plotter and devicetree checker. Free, closed source; files stay on your machine.
 
 ## Tips & tricks
 
