@@ -288,6 +288,7 @@ Table of content
 * [Sample Source: rnk is a RTOS targeting ARM architecture.](https://github.com/raphui/rnk)
 * [Sample Source: RTOS-From-Scratch](https://github.com/RTOS-From-Scratch/RTOS-From-Scratch)
 * [Sample Source: Embeded OS for PIC32MX270F256B](https://github.com/envzhu/kozos-pic)
+* [Sample Source: QuakeStop](https://github.com/1fakhri/quakestop) - Earthquake safe-stop controller for a metro line on QNX 8.0, in C: a resource manager per seismometer, a stop path above the non-root FIFO 63 ceiling, and a fault-injection drill. Runs in QEMU.
 * [How I ended up writing a new real-time kernel](https://dmitryfrank.com/articles/how_i_ended_up_writing_my_own_kernel)
 * [Sample Source: TNeo - a well-formed and carefully tested preemptive real-time kernel for 16- and 32-bits MCUs](https://github.com/dimonomid/tneo)
 * [yaos is an embedded operating system for Internet of Things(IoT) devices, specifically for a single-core processor without MMU virtualization.](https://github.com/onkwon/yaos)
