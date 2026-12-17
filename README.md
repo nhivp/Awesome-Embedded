@@ -431,6 +431,7 @@ Table of content
 * [CavalloCode](https://github.com/Cavallo-Enterprises/CavalloCode) - Open-source desktop IDE for embedded development with Arduino, ESP32, and Raspberry Pi Pico extensions, local PlatformIO builds, and an integrated serial monitor and plotter.
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
+* [Schematik](https://www.schematik.io/simulator/esp32) - Browser simulator for ESP32, ESP32-S3, C3 and C6, Arduino and Raspberry Pi Pico firmware with OLEDs, LCDs, LED strips and sensors, plus USB flashing from Chrome.
 
 ## Tips & tricks
 
