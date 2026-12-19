@@ -328,6 +328,7 @@ Table of content
 * [7 Steps to Writing a Simple Cooperative Scheduler](https://www.edn.com/7-steps-to-writing-a-simple-cooperative-scheduler/)
 * [A simple OS kernel for research, teaching, and fun](https://github.com/dthain/basekernel)
 * [Operating Systems C Term 2018](https://github.com/Mcdonoughd/CS3013)
+* [PXA](https://github.com/SmartArduino/pxa-workspace) - App system for ESP32-S3, ESP32-P4 and ESP32-S31 boards: a touch desktop and an on-device store, with signed, sandboxed WebAssembly apps that install and update without reflashing the firmware.
 
 ## WindowCE
 
