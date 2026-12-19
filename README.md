@@ -47,6 +47,7 @@ Table of content
 * [Interview Questions Archive by Company](https://docs.google.com/document/d/1uW030FMfBxKLxXz-eIwyzlMJdERN5DMEwtUnJMYsF-g/edit?usp=sharing)
 * [Coding Interview University](https://github.com/jwasham/coding-interview-university) - A complete computer science study plan to become a software engineer.
 * [EA-SKILL](https://github.com/jzl-maker/EA-SKILL)
+* [OhmWork: embedded C interview practice on a simulated STM32](https://ohmwork.io/)
 
 ## Embedded Software Skill
 
@@ -147,6 +148,7 @@ Table of content
 * [stm32-async-1wire](https://github.com/a5021/stm32-async-1wire) - Non-blocking, register-level 1-Wire master for STM32 (DS18B20 temperature driver on top). Hardware-timed (TIM1+DMA, DMAMUX on G0), interrupt-free, RTOS-agnostic; header-only backends for STM32F1/F0/G0; hardware-validated on Blue Pill (F103) and STM32G031; strong-pull-up parasite powering; released v1.6.1.
 
 * [SD Card OVID Player](https://github.com/akasa828/SD_Card_OVID_Player) - STM32F103 SD card frame-video player for SSD1306/SH1106 OLED, with FatFs file browsing and a Windows media converter.
+* [STM32 零基础自学 26 章](https://github.com/zhuguang-ZFG/STM32) - A 26-chapter Chinese STM32 course (HAL + STM32CubeMX): animated SVG diagrams for every peripheral, complete compilable examples with wiring tables, and a troubleshooting table keyed to real error messages such as `No target connected`.
 
 ### STM32F7
 * [STM32F7 Series](https://www.st.com/en/microcontrollers/stm32f7-series.html?querycriteria=productId=SS1858)
@@ -168,6 +170,7 @@ Table of content
 * [Wi-FI ESP8266 learning journey](https://github.com/xuhongv/StudyInEsp8266)
 * [Wi-FI ESP32 learning journey](https://github.com/xuhongv/StudyInEsp32)
 * [Sming - ESP8266/ESP32 IoT Framework](https://github.com/SmingHub/Sming)
+* [NLTP](https://github.com/indian-aman/NLTP-Arduino) - Zero-malloc, zero-float ANSI C99 wireless transport for ESP32, ESP8266, and bare-metal MCUs (`4,760 B` static RAM) with X25519/ChaCha20-Poly1305 AEAD, LZ4 compression, and GF(2^8) Cauchy forward error correction over ESP-NOW and UDP.
 
 
 ## Raspberry
@@ -253,6 +256,7 @@ Table of content
 * [low-level programming university #linux-kernel-and-device-driver](https://github.com/gurugio/lowlevelprogramming-university#linux-kernel-and-device-driver)
 * [Yocto Project](https://www.yoctoproject.org/) - Create custom Linux-based systems regardless of the hardware architecture.
 * [Buildroot](https://buildroot.org/) - Simple, efficient and easy-to-use tool to generate embedded Linux systems through cross-compilation.
+* [Kernel Field Guide](https://github.com/UtsavBalar1231/kernel-development-skills) - AI coding agent skill for Linux kernel driver, devicetree, debugging, and patch submission workflows.
 
 ## Assembly
 
@@ -299,6 +303,7 @@ Table of content
 * [TNKernel](http://www.tnkernel.com/index.html) - a compact and very fast real-time kernel for the embedded 32/16/8 bits microprocessors.
 * [Femto OS](http://www.femtoos.org/news.html) - a very concise portable real time - preemptive operating system (RTOS) for embedded microcontrollers with minimal ram and flash, say 2KB .. 16KB flash and 128 .. 1024 bytes ram.
 * [Real-Time Kernel '0'](https://github.com/antoniogiacomelli/RK0) - A lean, highly deterministic, low-latency real-time kernel for ARMv6/7M.
+* [CMRX real-time OS](https://github.com/ventZl/cmrx) - A compact memory-protected microkernel-based RTOS for ARMv6M/7M/8M, RISC-V and hosted POSIX emulation.
 
 ## Automotive
 
@@ -364,6 +369,7 @@ Table of content
 ### USB
 
 * [tinyusb](https://github.com/hathach/tinyusb) - An open source USB stack for a variety of Embedded Systems.
+* [usb-rea](https://github.com/emirmrkaljevic/usb-rea) - Reverse engineers USB devices from captures of their Windows vendor app (usbmon/USBPcap): infers the protocol with frame-level evidence and generates a Python pyusb driver for Linux.
 
 ## Others
 
@@ -408,6 +414,8 @@ Table of content
 * [edge-agents (ForestHub)](https://github.com/ForestHubAI/edge-agents) - Open-source (AGPL-3.0) 30 MB AI agent runtime for edge devices. Offline by default; GPIO/UART/MQTT as first-class nodes; local SLMs alongside cloud LLMs. Runs on Raspberry Pi 5, Jetson Orin Nano, STM32MP25, ctrlX CORE.
 * [TiGrIS](https://tigris-ml.dev) - Ahead-of-time compiler that tiles ONNX models to fit microcontrollers with fixed RAM and flash budgets, executed by a dependency-free C runtime.
 * [voicute](https://github.com/voicute/onnx-wakeword) - Lightweight keyword spotting and wake word detection engine for ESP32 with INT8 quantization (~74KB per keyword), multi-language support including Chinese, and cross-platform ONNX Runtime inference.
+* [tinymind](https://github.com/danmcleran/tinymind) - C++14 template library for neural networks on microcontrollers: fixed-point training on the device, int8 inference with PyTorch and ONNX importers, no heap allocation.
+* [LinnetTTS](https://github.com/VoxRT/LinnetTTS) - On-device streaming text-to-speech, ~41M params (31.5M LM + 9.9M decoder), 83 MB fp16 weights. 75% RTF on Raspberry Pi Zero 2 W (Cortex-A53, 4 threads); also runs on iPhone, Android, Linux desktop. Rust runtime with Android/iOS/Linux/Python bindings. Apache-2.0 code + custom weights license (free commercial use for built-in voices).
 
 ## Utilities
 
@@ -432,10 +440,12 @@ Table of content
 * [Zelos](https://zeloscloud.io) - Zelos is a data platform for hardware systems.
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
 * [LabWired](https://github.com/w1ne/labwired-core) - Deterministic firmware simulator for ARM Cortex-M, RISC-V and selected ESP32/Xtensa targets. Runs an unmodified ELF on a modeled board (peripherals, sensors, displays), with UART, GPIO and bus traces, YAML test scripts with JUnit output for CI, GDB/VS Code debugging, and an MCP server for AI agents. Written in Rust, MIT.
+* [CircuitPilot](https://github.com/Abdelhayali/CircuitPilot) - Open-source AI copilot for PCB design: picks real JLCPCB/LCSC parts, builds the schematic, places and autoroutes 2-layer boards with DRC, exports Gerbers and generates 3D-printable enclosures. Runs in the browser at [pcbgo.site](https://pcbgo.site); MCP server for Claude Code.
 
 ## Tips & tricks
 
 * [Awesome Cheat Sheets](https://github.com/mintisan/awesome-cheat-sheets/blob/master/README.md)
+* [Embedded & Hardware Engineering Handbook](https://github.com/X3lyz3/embedded-engineering-handbook) - Zero-fluff reference guide and cheatsheets for Op-Amps, MCU strapping pins, and Linux debugging.
 > Awesome Cheat Sheets for Developer Utility, like Git, Vim , Tmux, SublimeText, Markdown, Shell.
 
 * [Vim Config for Reading Linux Kernel Source Code](https://github.com/mintisan/oh-my-vim)
