@@ -80,6 +80,7 @@ Table of content
 ### General
 
 * [McuOnEclipse](https://mcuoneclipse.com) - Everything about Eclipse, microcontrollers, software and tools.
+* [Who pressed first?](https://github.com/blackravenai/circuit-quest-breadboard-lab/tree/main/split-second/uno) - Trace two active-low inputs on an Arduino Uno R3 and test how sampling can hide the order of button presses.
 
 ### Bare-metal programming (Don't need MCU)
 
