@@ -146,6 +146,7 @@ Table of content
 * [stm32-dc-dc](https://github.com/gemesa/stm32-dc-dc) - STM32 based DC-DC converter
 * [rustlink](https://github.com/gemesa/rustlink) - small set of Rust tools to program STM32 devices
 * [stm32-async-1wire](https://github.com/a5021/stm32-async-1wire) - Non-blocking, register-level 1-Wire master for STM32 (DS18B20 temperature driver on top). Hardware-timed (TIM1+DMA, DMAMUX on G0), interrupt-free, RTOS-agnostic; header-only backends for STM32F1/F0/G0; hardware-validated on Blue Pill (F103) and STM32G031; strong-pull-up parasite powering; released v1.6.1.
+* [STM32_C_Template](https://github.com/vim4all/STM32_C_Template) - STM32CubeMX + CMake project template for the STM32G431 (NUCLEO-G431RB), with a dev container and scripts to build, flash, debug with OpenOCD/GDB and open a serial console on Linux and Windows.
 
 * [SD Card OVID Player](https://github.com/akasa828/SD_Card_OVID_Player) - STM32F103 SD card frame-video player for SSD1306/SH1106 OLED, with FatFs file browsing and a Windows media converter.
 * [STM32 零基础自学 26 章](https://github.com/zhuguang-ZFG/STM32) - A 26-chapter Chinese STM32 course (HAL + STM32CubeMX): animated SVG diagrams for every peripheral, complete compilable examples with wiring tables, and a troubleshooting table keyed to real error messages such as `No target connected`.
@@ -171,6 +172,7 @@ Table of content
 * [Wi-FI ESP32 learning journey](https://github.com/xuhongv/StudyInEsp32)
 * [Sming - ESP8266/ESP32 IoT Framework](https://github.com/SmingHub/Sming)
 * [NLTP](https://github.com/indian-aman/NLTP-Arduino) - Zero-malloc, zero-float ANSI C99 wireless transport for ESP32, ESP8266, and bare-metal MCUs (`4,760 B` static RAM) with X25519/ChaCha20-Poly1305 AEAD, LZ4 compression, and GF(2^8) Cauchy forward error correction over ESP-NOW and UDP.
+* [ESP32_C_Template](https://github.com/vim4all/ESP32_C_Template) - ESP-IDF v6 C project template for ESP32 and ESP32-S3, with a dev container and scripts to build, flash, debug with OpenOCD and monitor.
 
 
 ## Raspberry
