@@ -460,6 +460,7 @@ Table of content
 * [Software Engineering Takeaways](https://blog.regehr.org/archives/1594)
 * [Embedsys weekly newsletter](https://embedsysweekly.com/)
 * [EdgeLog](https://edgelog.dev/) - Embedded and edge AI engineering notes, with measurements from running LLMs and agents against real hardware.
+* [Dual-core software 3D rendering on the ESP32-S3](https://clocteck.com/blogs/news/esp32-s3-software-3d-rendering) - How SoftGPU distributes rasterization across two cores and splits a depth buffer between internal SRAM and PSRAM.
 
 ## FAQ_Embedded
 
