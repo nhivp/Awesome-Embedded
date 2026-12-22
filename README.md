@@ -312,6 +312,8 @@ Table of content
 * [automotive software(OSEK & AUTOSAR) ](https://github.com/parai/as) - Because I am not powerful so I decided to develop tiny but smart part of automotive software based on open source, and create a general AUTOSAR & Automotive Software study environment.
 * [BlackFlag ECU](https://github.com/bad-antics/blackflag-ecu) - Automotive CAN bus security testing and analysis tool for ECU research, fuzzing, and reverse engineering of vehicle communication protocols.
 * [Tesla Mod](https://github.com/hypery11/flipper-tesla-fsd) - Tesla CAN bus toolkit for Flipper Zero (MCP2515 over SPI) and ESP32 (TWAI or MCP2515), with candump-format CAN capture, a live BMS dashboard, and read-modify-retransmit frame handlers for Model 3/Y/S/X.
+* [CAN Log Viewer](https://ocsaly.com/tools/can-log-viewer/) - Free browser tool that reads candump, SavvyCAN, Vector ASC and PCAN TRC logs, lists every ID with its cycle time, and compares two logs to show which bits changed.
+* [LIN Bus Calculator](https://ocsaly.com/tools/lin-bus-calculator/) - Free browser tool for the LIN protected identifier, classic and enhanced checksum and frame timing, with C code.
 
 ## OS
 
