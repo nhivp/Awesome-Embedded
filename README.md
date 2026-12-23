@@ -340,6 +340,7 @@ Table of content
 ## Compiler
 
 * [ARM Compiler - armasm User Guide](https://static.docs.arm.com/dui0801/i/DUI0801I_armasm_user_guide.pdf)
+* [TriCore GCC for macOS](https://github.com/winterlzd/tricore-gcc-macos-arm64) - Native Apple Silicon C/C++ cross-compiler for Infineon AURIX microcontrollers.
 
 ## Bootloader
 
