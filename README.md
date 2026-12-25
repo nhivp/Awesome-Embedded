@@ -441,6 +441,7 @@ Table of content
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
 * [LabWired](https://github.com/w1ne/labwired-core) - Deterministic firmware simulator for ARM Cortex-M, RISC-V and selected ESP32/Xtensa targets. Runs an unmodified ELF on a modeled board (peripherals, sensors, displays), with UART, GPIO and bus traces, YAML test scripts with JUnit output for CI, GDB/VS Code debugging, and an MCP server for AI agents. Written in Rust, MIT.
 * [CircuitPilot](https://github.com/Abdelhayali/CircuitPilot) - Open-source AI copilot for PCB design: picks real JLCPCB/LCSC parts, builds the schematic, places and autoroutes 2-layer boards with DRC, exports Gerbers and generates 3D-printable enclosures. Runs in the browser at [pcbgo.site](https://pcbgo.site); MCP server for Claude Code.
+* [LegacyMind](https://www.legacymind.de/en/formats) - Hosted firmware analysis for device makers. Upload a Keil, IAR or GNU Arm ELF/AXF or an embedded Linux image and get the libraries built in with their versions (for example CMSIS packs, RTX5, FreeRTOS, lwIP, mbedTLS, STM32Cube), known vulnerabilities, hardening checks and embedded keys, exported as a CycloneDX or SPDX SBOM. Commercial, free check for one file.
 
 ## Tips & tricks
 
