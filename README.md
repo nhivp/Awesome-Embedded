@@ -171,6 +171,7 @@ Table of content
 * [Wi-FI ESP32 learning journey](https://github.com/xuhongv/StudyInEsp32)
 * [Sming - ESP8266/ESP32 IoT Framework](https://github.com/SmingHub/Sming)
 * [NLTP](https://github.com/indian-aman/NLTP-Arduino) - Zero-malloc, zero-float ANSI C99 wireless transport for ESP32, ESP8266, and bare-metal MCUs (`4,760 B` static RAM) with X25519/ChaCha20-Poly1305 AEAD, LZ4 compression, and GF(2^8) Cauchy forward error correction over ESP-NOW and UDP.
+* [ESP32 BLE shows up on Android but not on iOS](https://shailendraram.com/blog/esp32-ble-not-showing-up-on-ios) - Debugging guide covering the 31-byte advertising limit, service UUID filtering, cached GATT tables and the connection parameters iOS accepts, with an ESP-IDF advertising example.
 
 
 ## Raspberry
