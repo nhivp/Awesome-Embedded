@@ -416,6 +416,7 @@ Table of content
 * [voicute](https://github.com/voicute/onnx-wakeword) - Lightweight keyword spotting and wake word detection engine for ESP32 with INT8 quantization (~74KB per keyword), multi-language support including Chinese, and cross-platform ONNX Runtime inference.
 * [tinymind](https://github.com/danmcleran/tinymind) - C++14 template library for neural networks on microcontrollers: fixed-point training on the device, int8 inference with PyTorch and ONNX importers, no heap allocation.
 * [LinnetTTS](https://github.com/VoxRT/LinnetTTS) - On-device streaming text-to-speech, ~41M params (31.5M LM + 9.9M decoder), 83 MB fp16 weights. 75% RTF on Raspberry Pi Zero 2 W (Cortex-A53, 4 threads); also runs on iPhone, Android, Linux desktop. Rust runtime with Android/iOS/Linux/Python bindings. Apache-2.0 code + custom weights license (free commercial use for built-in voices).
+* [Kanti TTS](https://github.com/kantiai/kanti-tts) - English text to speech in 254 KB of plain C99, voice, engine and pronunciation dictionary included. Runs offline on ESP32-C3 and ESP32-P4. Apache-2.0 code and weights.
 
 ## Utilities
 
