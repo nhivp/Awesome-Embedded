@@ -398,6 +398,7 @@ Table of content
 ## Embedded GUI Development
 * [Embedded Wizard](https://www.embedded-wizard.de/) - Sophisticated GUI for Your Embedded Platform
 * [lvgl](https://lvgl.io/) - Graphics library to create an embedded GUI with easy-to-use graphical elements, beautiful visual effects and low memory footprint. It offers anti-aliasing, opacity, and animations using only one frame buffer.
+* [LumiLang engine](https://github.com/lumilang/lumilang-engine) - Rendering engine that draws a screen natively from a small design file, so it changes without rebuilding or flashing the firmware; an AI can write the file. LumiLang's own renderer; LVGL still draws some parts. Runs on ESP32 and Linux; one design fits round, square and e-paper displays. Website: [lumilang.ai](https://lumilang.ai).
 
 ## Machine Learning & AI on MCU
 * [nnom](https://github.com/majianjia/nnom) - A higher-level Neural Network library for microcontrollers.
