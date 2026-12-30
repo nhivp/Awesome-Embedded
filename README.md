@@ -441,6 +441,7 @@ Table of content
 * [testium](https://github.com/testium-HIL/testium) - YAML-driven test sequencer for hardware-in-the-loop and integration testing, scriptable in Python and Lua.
 * [LabWired](https://github.com/w1ne/labwired-core) - Deterministic firmware simulator for ARM Cortex-M, RISC-V and selected ESP32/Xtensa targets. Runs an unmodified ELF on a modeled board (peripherals, sensors, displays), with UART, GPIO and bus traces, YAML test scripts with JUnit output for CI, GDB/VS Code debugging, and an MCP server for AI agents. Written in Rust, MIT.
 * [CircuitPilot](https://github.com/Abdelhayali/CircuitPilot) - Open-source AI copilot for PCB design: picks real JLCPCB/LCSC parts, builds the schematic, places and autoroutes 2-layer boards with DRC, exports Gerbers and generates 3D-printable enclosures. Runs in the browser at [pcbgo.site](https://pcbgo.site); MCP server for Claude Code.
+* [LogBrew](https://logbrew.co) - Application monitoring, error tracking, log management, and distributed tracing with MIT-licensed C99 and C++17 SDKs that have bounded event queues and pluggable transports, plus a hosted MCP server and CLI for any AI coding agent. Generous free tier with 100k errors and 50 GB of logs a month, no card needed.
 
 ## Tips & tricks
 
