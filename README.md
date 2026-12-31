@@ -340,6 +340,7 @@ Table of content
 ## Compiler
 
 * [ARM Compiler - armasm User Guide](https://static.docs.arm.com/dui0801/i/DUI0801I_armasm_user_guide.pdf)
+* [PRPL](https://github.com/thecharge/prpl-lang) - Typed systems language compiling to freestanding MCU objects (`rp2040`, `stm32f4`, `stm32h7`, `esp32c3`/`c6`/`c61`, `ch32v003`/`v307`) alongside native and WebAssembly targets.
 
 ## Bootloader
 
