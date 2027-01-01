@@ -242,6 +242,7 @@ Table of content
 
 * [Linux inside](https://github.com/0xAX/linux-insides) - A little bit about a linux kernel
 * [Writing device drivers in Linux](http://freesoftwaremagazine.com/articles/drivers_linux/)
+* [Linux Driver Debugging on New Hardware](https://elecorigin.com/linux-driver-debugging-new-hardware/) - Compare board measurements, the loaded device tree and probe logs to isolate bring-up faults.
 * [YOLINUX Tutorials](http://www.yolinux.com/TUTORIALS/)
 * [Linux driver programming](https://sites.google.com/site/embedded247/ddcourse)
 * [Free training materials and conference presentations](https://bootlin.com/docs/)
