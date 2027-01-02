@@ -340,6 +340,7 @@ Table of content
 ## Compiler
 
 * [ARM Compiler - armasm User Guide](https://static.docs.arm.com/dui0801/i/DUI0801I_armasm_user_guide.pdf)
+* [AugLang](https://github.com/augmentation-ai/auglang) - Self-compiled typed systems language emitting zero-libc Linux x86-64 ELFs, Android 15/16 16 KiB page-aligned AArch64 static ELFs, and hardened C11 PIE binaries (Apache-2.0).
 
 ## Bootloader
 
